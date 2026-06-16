@@ -1,0 +1,6 @@
+{
+  "name": "Школьный Хаб 2026",
+  "description": "Telegram Mini App для школьников Беларуси: 10-балльный калькулятор, справочник формул РБ, Помодоро-таймер и исторический квиз к 2026 году.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
